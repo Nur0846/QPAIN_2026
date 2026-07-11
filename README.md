@@ -127,15 +127,16 @@ BAN-DHATE/
 If you use this dataset in your research, please cite:
 
 ```bibtex
-@inproceedings{bandhate2026slaying,
-  title={BAN-DHATE: Slaying Dialectal Hate with BanglaBERT Intelligence},
+@INPROCEEDINGS{11545621,
   author={Alam, Nur and Muktadi, Md. Taisirul and Omi, Madhubi Ashraf and Karim, Sakib},
-  booktitle={Proceedings of the 2026 IEEE 2nd International Conference on Quantum Photonics, Artificial Intelligence, and Networking (QPAIN)},
+  booktitle={2026 IEEE 2nd International Conference on Quantum Photonics, Artificial Intelligence & Networking (QPAIN)}, 
+  title={BAN-DHATE: Slaying Dialectal Hate with BanglaBERT Intelligence}, 
   year={2026},
-  pages={1--6},
-  publisher={IEEE},
-  doi={10.1109/QPAIN69676.2026.11545621}
-}
+  volume={},
+  number={},
+  pages={1-6},
+  keywords={Modeling;Hate speech;Machine learning;Voice activity detection;Accuracy;Printing;Machining;Deep learning;Support vector machines;Transformers;Hate Speech;BIDWESH;BAN-DHATE;LIME;CNN;BiLSTM;BanglaBERT;Dialect-Aware Detection;Explainable AI},
+  doi={10.1109/QPAIN69676.2026.11545621}}
 ```
 
 ---
